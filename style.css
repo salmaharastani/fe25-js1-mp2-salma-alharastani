@@ -1,0 +1,151 @@
+/* === Baslayout === */
+body {
+  font-family: system-ui, sans-serif;
+  background: linear-gradient(180deg, #06121f, #0c1b2d);
+  color: #eef6ff;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Semantiska element */
+header, main, footer, section, aside, article {
+  margin: 1rem;
+  text-align: center;
+}
+
+/* === Header === */
+header h1 {
+  color: #7dd3fc;
+  margin-bottom: 0.2rem;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+header p {
+  color: #aec6d9;
+  font-size: 1rem;
+}
+
+/* === Spelcontainer === */
+main {
+  background: rgba(255, 255, 255, 0.08);
+  padding: 2rem;
+  border-radius: 14px;
+  max-width: 520px;
+  width: 90%;
+  backdrop-filter: blur(6px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+/* === Inputfält === */
+input {
+  padding: 0.5rem 0.8rem;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+}
+
+input::placeholder {
+  color: #bcd0e5;
+}
+
+/* === Knappar === */
+button {
+  padding: 0.75rem 1.2rem;
+  margin: 0.4rem;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(90deg, #38bdf8, #0ea5e9);
+  color: #031d2d;
+  font-weight: 700;
+  cursor: pointer;
+  letter-spacing: 0.5px;
+  transition: 0.15s;
+  box-shadow: 0 4px 12px rgba(56, 189, 248, 0.3);
+}
+
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 14px rgba(56, 189, 248, 0.45);
+}
+
+/* === Tärning === */
+output {
+  display: inline-block;
+  background: rgba(255,255,255,0.15);
+  font-size: 3rem;
+  font-weight: 800;
+  border-radius: 14px;
+  padding: 1.5rem 2.8rem;
+  margin: 1rem 0;
+  min-width: 4rem;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.4);
+}
+
+/* === Lista med statistik === */
+ul {
+  list-style: none;
+  padding: 0;
+  font-size: 1.1rem;
+  line-height: 1.8rem;
+}
+
+/* === Modal (Vinstskärm) === */
+#winModal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.75);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  backdrop-filter: blur(4px);
+}
+
+#winModal[hidden] {
+  display: none !important;
+}
+
+#winModal article {
+  background: #073047;
+  padding: 2.2rem;
+  border-radius: 14px;
+  color: #eaffff;
+  width: 80%;
+  max-width: 420px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.6);
+  border: 1px solid rgba(255,255,255,0.12);
+}
+
+#winModal h2 {
+  margin-top: 0;
+  font-size: 1.8rem;
+  color: #7de3ff;
+}
+
+/* === Footer === */
+footer {
+  color: #9fb3c6;
+  font-size: 0.9rem;
+  margin-top: auto;
+}
+
+/* === Mobilvänlighet === */
+@media (max-width: 600px) {
+  main {
+    padding: 1.2rem;
+  }
+
+  button {
+    width: 90%;
+  }
+
+  output {
+    font-size: 2.3rem;
+    padding: 1rem 2rem;
+  }
+}

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pig – Tärningsspelet</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <!-- Sida rubrik -->
+  <header>
+    <h1>Pig – Tärningsspelet</h1>
+    <p>Målet är att nå 100 poäng. Slår du en etta förlorar du omgångspoängen!</p>
+  </header>
+
+  <!-- Huvudinnehåll -->
+  <main>
+
+    <!-- Sektion: Namn -->
+<section aria-label="Spelare">
+  <h2>Spelarinställningar</h2>
+
+  <form id="nameForm">
+    <label for="playerName">Spelarnamn:</label>
+    <input id="playerName" type="text" placeholder="Skriv ditt namn" required>
+
+    <button type="submit" id="setName">Spara namn</button>
+  </form>
+
+  <p id="displayName"><strong>Spelare:</strong> Ingen spelare vald</p>
+</section>
+
+
+    <!-- Sektion: Poäng -->
+    <section aria-label="Poäng">
+      <h2>Poängstatus</h2>
+
+      <ul>
+        <li>Totala poäng: <span id="totalScore">0</span></li>
+        <li>Omgångens poäng: <span id="roundScore">0</span></li>
+        <li>Antal omgångar: <span id="roundCount">0</span></li>
+      </ul>
+    </section>
+
+    <!-- Sektion: Tärning -->
+    <section aria-label="Tärning">
+      <h2>Tärning</h2>
+      <output id="dice" aria-live="polite">–</output>
+    </section>
+
+    <!-- Sektion: Kontroller -->
+    <section aria-label="Kontroller">
+      <h2>Kontroller</h2>
+      <button id="rollBtn">Kasta</button>
+      <button id="holdBtn">Frys</button>
+      <button id="resetBtn">Starta om</button>
+    </section>
+
+    <!-- Sektion: Statusmeddelande -->
+    <section aria-label="Status">
+      <p id="statusText">Spelet väntar på kast...</p>
+    </section>
+
+  </main>
+
+  <!-- Vinstmodal -->
+  <aside id="winModal" hidden aria-live="assertive">
+    <article>
+      <h2>Grattis! Du vann!</h2>
+      <p id="winMessage"></p>
+      <button id="playAgain">Spela igen</button>
+    </article>
+  </aside>
+
+  <!-- Sidfot -->
+  <footer>
+    <p>&copy; 2025 Pig Dice Game – Miniprojekt 2</p>
+  </footer>
+
+</body>
+</html>
